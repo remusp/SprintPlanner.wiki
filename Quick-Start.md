@@ -37,4 +37,8 @@ FullAvailability = (DaysInSprint - DaysOff) * HoursPerDay
 5. Go to the Planning view
     1. Click the 'Get team data' action
 [[https://user-images.githubusercontent.com/7755563/79275119-49747680-7eae-11ea-9f96-595e4b286fe7.png|Step 5]]
-
+Planning details:
+- For issues with subtasks, only the subtasks are listed
+- An issue without subtasks will be listed with 'Task ID' and 'Task summary' as empty values
+- To quickly assign an issue to a different team member, right-click the issue to open the Assignables context menu
+You can use this report to get an idea if the team is over committed, 
