@@ -36,5 +36,5 @@ FullAvailability = (DaysInSprint - DaysOff) * HoursPerDay
 
 5. Go to the Planning view
     1. Click the 'Get team data' action
-https://user-images.githubusercontent.com/7755563/79275119-49747680-7eae-11ea-9f96-595e4b286fe7.png
+[[https://user-images.githubusercontent.com/7755563/79275119-49747680-7eae-11ea-9f96-595e4b286fe7.png|Step 5]]
 
