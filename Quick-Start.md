@@ -26,4 +26,11 @@ This will populate the grid with team members that have tasks assigned in the se
     1. To remove a team member from the grid, select their corresponding line and hit 'Delete' on the keyboard
     1. Set the Hours per day and days off for each team member
 [[https://user-images.githubusercontent.com/7755563/79272494-33fd4d80-7eaa-11ea-9c22-ab05239000fd.png|Step 4]]
+    1. Full availability and target availability will be auto-calculated for each team member  
+
+**Full availability** is calculated using the following formula:  
+FullAvailability = (DaysInSprint - DaysOff) * HoursPerDay
+
+**Target availability** in hours is calculated using the following formula:  
+`TargetAvailabilityHours = FullAvailability * TargetAvailabilityPercent / 100`
 
