@@ -19,3 +19,11 @@ Use an API token for a  **JIRA Cloud** instance
     1. Select a sprint from the drop-down
 [[https://user-images.githubusercontent.com/7755563/79267727-4ffcf100-7ea2-11ea-85d1-48bd74aa7807.png|Step 3]]
 4. Go to the 'Team capacity' view
+    1. Set the number of sprint days
+    1. Set the target availability for each team member, from 0 to 100%
+    1. Click the 'Refresh' button (or hit F5)  
+This will populate the grid with team members that have tasks assigned in the selected sprint (in the Planning view)
+    1. To remove a team member from the grid, select their corresponding line and hit 'Delete' on the keyboard
+    1. Set the Hours per day and days off for each team member
+[[https://user-images.githubusercontent.com/7755563/79272494-33fd4d80-7eaa-11ea-9c22-ab05239000fd.png|Step 4]]
+
