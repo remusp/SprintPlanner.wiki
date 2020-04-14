@@ -40,6 +40,7 @@ FullAvailability = (DaysInSprint - DaysOff) * HoursPerDay
 Planning details:
 - For issues with subtasks, only the subtasks are listed
 - An issue without subtasks will be listed with 'Task ID' and 'Task summary' as empty values
-- To quickly assign an issue to a different team member, right-click the issue to open the Assignables context menu
+- To quickly assign an issue to a different team member, right-click the issue to open the 'Assign' context menu
+[[https://user-images.githubusercontent.com/7755563/79276775-46c75080-7eb1-11ea-82a7-b978a977b07f.png|Assign menu]]
 
 You can use this report to get an idea if the team is over committed, well balanced, or can take more work into the sprint.
